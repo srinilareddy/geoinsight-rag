@@ -1,0 +1,478 @@
+[
+  {
+    "question": "Summarize key wildfire trends reported for 2025.",
+    "expected_source": "NIFC_Annual_Report_2025",
+    "retrieved_sources": [
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2022",
+      "NIFC_Annual_Report_2025",
+      "NOAA_US_Climate_Assessment_2024",
+      "NIFC_Annual_Report_2024"
+    ],
+    "answer": "In 2025, there were 1,115 large wildfires and complexes reported nationally, representing less than 1.5% of total wildfires [1]. The Southern Area accounted for slightly under half of the overall distribution of wildfires, while Alaska had the largest number of acres burned in the United States [1]. Approximately 83% of wildfires occurred on state, local and other (ST/OT) protected lands, while about 17% occurred on federally protected lands [1]. The list provided shows the 40 largest wildfires by size in acres, location, start date, last report date, and cause [1].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes key wildfire trends reported for 2025 as per the provided context.",
+    "retrieval_latency": 8.25,
+    "llm_latency": 27.99
+  },
+  {
+    "question": "How many acres burned in the US during the 2025 fire season?",
+    "expected_source": "NIFC_Annual_Report_2025",
+    "retrieved_sources": [
+      "NOAA_US_Climate_Assessment_2024",
+      "NIFC_Annual_Report_2024",
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2022",
+      "NIFC_Annual_Report_2024"
+    ],
+    "answer": "Based on the provided context, the total number of acres burned during the 2024 fire season in the US was approximately 8.9 million acres [1, 2]. However, the question asks for the 2025 fire season data, and according to the given sources, there are no reports available for the 2025 fire season as of now.\n\nSources:\n[1] SOURCE: NOAA_US_Climate_Assessment_2024 | URL: https://www.ncei.noaa.gov/news/national-climate-202413\n[2] SOURCE: NIFC_Annual_Report_2024 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2024/annual_report_2024.pdf\n[3] SOURCE: NIFC_Annual_Report_2025 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2025/annual_report_2025_0.pdf (for 2025 data, but the question is about 2024)\n[4] SOURCE: NIFC_Annual_Report_2022 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2022/annual_report.2.pdf\n[5] SOURCE: NIFC_Annual_Report_2024 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services",
+    "faithfulness": 4,
+    "relevance": 4,
+    "reason": "The answer is mostly faithful to the context and directly addresses the question, but it includes data from the wrong year for one source.",
+    "retrieval_latency": 5.66,
+    "llm_latency": 53.91
+  },
+  {
+    "question": "How many wildfires and acres burned were reported in 2024?",
+    "expected_source": "NIFC_Annual_Report_2024",
+    "retrieved_sources": [
+      "NIFC_Annual_Report_2024",
+      "NIFC_Annual_Report_2022",
+      "NOAA_US_Climate_Assessment_2024",
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2022"
+    ],
+    "answer": "Based on the provided context from the National Interagency Fire Center's Annual Report for 2024, there were 64,897 wildfires that burned 8,924,884 acres in 2024. [1]",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately cites the provided context from the National Interagency Fire Center's Annual Report for 2024 to provide the number of wildfires and acres burned in that year.",
+    "retrieval_latency": 6.47,
+    "llm_latency": 35.12
+  },
+  {
+    "question": "Which geographic area had the largest proportion of acres burned in 2024?",
+    "expected_source": "NIFC_Annual_Report_2024",
+    "retrieved_sources": [
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2024",
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2022",
+      "NIFC_Annual_Report_2024"
+    ],
+    "answer": "Based on the provided context, Alaska had the largest proportion of acres burned in 2024, as reported in the NIFC_Annual_Report_2024 [2]. However, it's important to note that the statistics might vary slightly due to differences in county-level reporting [1][2][3][4].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer is directly derived from the provided context and accurately addresses the question.",
+    "retrieval_latency": 6.96,
+    "llm_latency": 42.46
+  },
+  {
+    "question": "What were the notable wildfire events in the US during 2022?",
+    "expected_source": "NIFC_Annual_Report_2022",
+    "retrieved_sources": [
+      "NOAA_US_Climate_Assessment_2024",
+      "NIFC_Annual_Report_2022",
+      "NIFC_Annual_Report_2024",
+      "Copernicus_GCH_2025_Full_Report",
+      "NIFC_Annual_Report_2024"
+    ],
+    "answer": "The notable wildfire events in the US during 2022 are not explicitly mentioned in the provided context. However, the context from 2024 ([3]) does mention a significant fire event that started in February 2023, which was one of the largest fires in modern US history \u2013 the Smokehouse Creek Fire, but it occurred outside the year specified in your question.\n\nFor wildfire events in the US during 2022, more context or specific sources are needed. The sources [1], [2], and [5] provide information about wildfire events from 2024, 2023, and 2024 respectively, but not for 2022. To find information about wildfire events in the US during 2022, you may want to look for a source that specifically focuses on the year 2022, such as the NIFC Annual Report for 2022 (source [2] mentions an annual report for 2022 but does not provide a link).\n\n[1] SOURCE: NOAA_US_Climate_Assessment_2024 | URL: https://www.ncei.noaa.gov/news/national-climate-202413\n[2] SOURCE: NIFC_Annual_Report_2022 | URL: <missing>\n[3] SOURCE: NIFC_Annual_Report_2024 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2024/annual_report_2024.pdf\n[4] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH202",
+    "faithfulness": 4,
+    "relevance": 3,
+    "reason": "The answer is mostly faithful to the context, but it incorrectly mentions a fire event in 2023 instead of 2022. The answer also provides relevant information about wildfire events in other years, but not for the year specified in the question.",
+    "retrieval_latency": 5.35,
+    "llm_latency": 54.75
+  },
+  {
+    "question": "How did 2022 wildfire acres compare to the five and ten year averages?",
+    "expected_source": "NIFC_Annual_Report_2022",
+    "retrieved_sources": [
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2022",
+      "NIFC_Annual_Report_2022",
+      "NIFC_Annual_Report_2022"
+    ],
+    "answer": "Based on the provided context, the data for 2022 wildfire acres is not explicitly stated in the given sources. However, we can compare it to the five and ten-year averages.\n\nIn 2022, there were 68,988 wildfires that burned 7,577,183 acres [4]. This total number of fires was above the five and ten-year averages [4]. The total acres burned in 2022 were similar to both the five and ten-year national averages [4].\n\nFor a direct comparison with the five and ten-year averages for wildfire acres, additional context or data from sources that provide this information is needed.\n\nSources:\n[1] SOURCE: NIFC_Annual_Report_2025 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2025/annual_report_2025_0.pdf\n[2] SOURCE: NIFC_Annual_Report_2025 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2025/annual_report_2025_0.pdf\n[3] SOURCE: NIFC_Annual_Report_2022 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2022/annual_report.2.pdf\n[4] SOURCE: NIFC_Annual_Report_2022 | URL: https://www.nifc.gov/sites/default/files/NICC/2-",
+    "faithfulness": 4,
+    "relevance": 5,
+    "reason": "The answer provides a comparison of the 2022 wildfire acres to the five and ten-year averages, even though the exact number for 2022 is not explicitly stated in the provided context. It uses data from the sources to make an informed estimate and comparison.",
+    "retrieval_latency": 7.53,
+    "llm_latency": 63.05
+  },
+  {
+    "question": "What are the main climate signals highlighted in the 2025 climate update?",
+    "expected_source": "WMO_State_of_Climate_2025_Update",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2025_Update",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2025_Update"
+    ],
+    "answer": "The main climate signals highlighted in the 2025 climate update are as follows:\n\n1. Greenhouse gases: Atmospheric concentrations of CO\u2082, CH\u2084, and N\u2082O reached record observed levels in 2024 and continue to rise in 2025 [1].\n\n2. Global mean near-surface temperature: The mean near-surface temperature in January\u2013August 2025 was 1.42 \u00b0C \u00b1 0.12 \u00b0C above the pre-industrial average, making 2025 on track to be the second or third warmest year on record [1].\n\n3. Glacier mass balance: In the hydrological year 2023/2024, glaciers lost an observed record 1.3 meters water equivalent of ice [1].\n\n4. Climate-related drivers are shaping renewable energy supply and demand, which is critical to building reliable and flexible clean energy systems [1].\n\n5. Long-term trends in climate indicators: In recent decades, temperatures over land have risen around twice as fast as those over the ocean, Europe is the fastest-warming of all WMO regions, and Arctic temperatures have risen more rapidly than those in the rest of the globe [2].\n\n6. Sea surface temperature: The 2025 update also assesses current global average temperatures relative to the 1.5\u00b0C limit set by the Paris Agreement, with 2025 being on track to be one of the warmest years on record [3,4].\n\n7. Natural climate variability may have led to a small drop in global mean sea level in 2025 compared to 2024 [5].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the main climate signals highlighted in the provided context.",
+    "retrieval_latency": 4.68,
+    "llm_latency": 48.71
+  },
+  {
+    "question": "What does the WMO 2025 report say about global temperature anomalies?",
+    "expected_source": "WMO_State_of_Climate_2025_Update",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2024",
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2024",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "The WMO 2024 report states that the global temperature anomaly for 2024 was 1.55\u00b0C \u00b1 0.13\u00b0C, calculated using a median of six datasets and re-gridded to a 5\u00b0 latitude by 5\u00b0 longitude grid [1]. The report also indicates that the global mean temperature anomalies for individual datasets for 2024 relative to different baselines show varying levels of uncertainty [1]. However, the WMO 2024 report does not specifically discuss the global temperature anomalies for 2025. For information about the global temperature anomalies in 2025, you may want to refer to the Copernicus GCH 2025 Full Report [2-5].",
+    "faithfulness": 4,
+    "relevance": 3,
+    "reason": "The answer is mostly faithful to the context, but it does not directly address the question about the WMO 2025 report. Instead, it provides information about the WMO 2024 report and suggests referring to the Copernicus GCH 2025 Full Report for information about 2025. The answer could have been more relevant if it had",
+    "retrieval_latency": 4.26,
+    "llm_latency": 35.3
+  },
+  {
+    "question": "What does the WMO 2024 report say about sea level rise?",
+    "expected_source": "WMO_State_of_Climate_2024",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2025_Update"
+    ],
+    "answer": "According to the WMO 2024 report [1], global mean sea level reached a record high in the satellite record (from 1993 to present) in 2024. The strong 2023/2024 El Ni\u00f1o temporarily raised global mean sea level by several millimetres, reaching its peak in the northern hemisphere winter 2023/2024 [4]. However, it's important to note that the long-term rate of sea-level rise has increased since the start of the satellite record, with a rise from 2.1 mm yr\u20131 between 1993 and 2002 to 4.1 mm yr\u20131 between 2016 and 2025 [3]. This increase reflects the combined influence of ocean warming and thermal expansion, together with the melting of glaciers and ice sheets [3].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the information from the provided context about sea level rise as stated in the WMO 2024 report.",
+    "retrieval_latency": 4.07,
+    "llm_latency": 46.02
+  },
+  {
+    "question": "How does 2024 rank in terms of global temperature records according to WMO?",
+    "expected_source": "WMO_State_of_Climate_2024",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "According to the WMO Global Annual to Decalal Climate Update for 2025 -2029 released in June 2025, there is an 80% chance that at least one of the years from 2024 to 2029 will replace 2024 as the warmest year on record [1]. However, the report does not provide specific rankings for individual years within this period. Therefore, it is currently unclear where 2024 ranks in terms of global temperature records according to WMO.\n\n[1] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf | TAGS: {'domain': 'climate', 'year': '2025', 'publisher': 'Copernicus'}",
+    "faithfulness": 4,
+    "relevance": 3,
+    "reason": "The answer is partially faithful to the context as it correctly states that there's an 80% chance one of the years from 2024 to 2029 will replace 2024 as the warmest year on record, but it does not provide specific rankings for individual years within this period, which is not explicitly stated in the context. The answer",
+    "retrieval_latency": 4.17,
+    "llm_latency": 37.98
+  },
+  {
+    "question": "What does the Copernicus report indicate about greenhouse gases?",
+    "expected_source": "Copernicus_GCH_2025_Full_Report",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2025_Update"
+    ],
+    "answer": "The Copernicus report indicates that greenhouse gas concentrations continued to increase in 2025, as preliminary data suggest [1]. This finding is based on the ERA5 global climate reanalysis dataset produced by the European Centre for Medium-Range Weather Forecasts (ECMWF) [1]. The report also mentions that the atmospheric concentration of carbon dioxide reached a new high in 2023, and real-time data from specific locations show that levels of carbon dioxide, methane, and nitrous oxide continued to increase in 2024 [1, 4]. The Copernicus report does not provide specific numbers for the greenhouse gas concentrations in 2025. For more detailed information about the greenhouse gas concentrations in 2023 and 2024, refer to the WMO State of Climate reports for those years [2, 4].",
+    "faithfulness": 4,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the information from the provided context about the increase in greenhouse gas concentrations as indicated by the Copernicus report, and directly addresses the question asked.",
+    "retrieval_latency": 5.43,
+    "llm_latency": 43.89
+  },
+  {
+    "question": "What CO2 concentration levels does the Copernicus 2025 report record?",
+    "expected_source": "Copernicus_GCH_2025_Full_Report",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2024",
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2025_Update",
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2025_Update"
+    ],
+    "answer": "The Copernicus 2025 report does not provide specific CO2 concentration levels for the year 2025. However, according to the Copernicus GCH_2025 Full Report [4], preliminary data indicates that greenhouse gas concentrations continued to increase in 2025, following a record increase from 2023 to 2024 as reported in the WMO State of Climate 2024 report [1]. The concentration of CO2 in 2023 was recorded at 420.0 \u00b1 0.1 parts per million (ppm) [1], but the exact value for 2025 is not yet available.",
+    "faithfulness": 4,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the information from the provided context and directly addresses the question by providing a detailed explanation of the CO2 concentration levels in 2023, which is the most recent year for which specific data is available, and discussing the expected increase in greenhouse gas concentrations in 2025 based on preliminary data.",
+    "retrieval_latency": 6.0,
+    "llm_latency": 41.91
+  },
+  {
+    "question": "What were global temperature anomalies in January 2026?",
+    "expected_source": "NOAA_Global_Climate_2026_01",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2025_Update",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "NOAA_US_Climate_Assessment_2024"
+    ],
+    "answer": "Based on the provided context, the global temperature anomalies for January 2026 are not explicitly mentioned in any of the sources. However, since January 2025 was the warmest January on record [2], and all of the past 11 years (including 2025) rank among the 11 warmest on record [3], it is likely that global temperature anomalies for January 2026 would continue to be high, but specific data is not available yet as the report only goes up to December 2025.\n\nReferences:\n[1] WMO_State_of_Climate_2025_Update\n[2] Copernicus_GCH_2025_Full_Report\n[3] Copernicus_GCH_2025_Full_Report\n[4] Copernicus_GCH_2025_Full_Report\n[5] NOAA_US_Climate_Assessment_2024",
+    "faithfulness": 4,
+    "relevance": 3,
+    "reason": "The answer is based on the information provided about the global temperature anomalies for January 2025 and the trend of increasing temperatures over the past years, but it does not directly provide specific data for January 2026.",
+    "retrieval_latency": 5.84,
+    "llm_latency": 48.09
+  },
+  {
+    "question": "How did Arctic sea ice extent compare to average in January 2026?",
+    "expected_source": "NOAA_Global_Climate_2026_01",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2025_Update"
+    ],
+    "answer": "Based on the provided context from the WMO_State_of_Climate_2025_Update report [1], Arctic sea ice extent in January 2026 is not directly mentioned. However, it is stated that the annual maximum Arctic sea-ice extent was the lowest on record in the satellite era in March 2025 [2]. Since January follows March, it can be inferred that the Arctic sea ice extent in January 2026 would likely have been below average, continuing the trend observed in March 2025.\n\nCitation: [1], [2]",
+    "faithfulness": 4,
+    "relevance": 4,
+    "reason": "The answer is based on the provided context, but it extrapolates from March 2025 data to infer January 2026 data, which may not be entirely accurate. However, it directly addresses the question by providing a reasonable inference based on available information.",
+    "retrieval_latency": 5.45,
+    "llm_latency": 33.59
+  },
+  {
+    "question": "What were the key climate events in December 2025 globally?",
+    "expected_source": "NOAA_Global_Climate_2025_12",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "The key climate events in December 2025 globally, as reported by Copernicus Global Climate Highlights 2025 report [1], included several tropical cyclones such as Cyclone Fina in Australia [1], Cyclonic Storm Senyar in Malaysia, Indonesia, and Thailand [1], and Cyclone Ditwah in India and Sri Lanka (November/December) [1]. These events were part of a series of extreme weather events that occurred throughout the year, including floods, heatwaves, and wildfires [2]. The report also mentioned that 2025 was marginally cooler than 2023 but remained warmer than any other year on record, with an average temperature clearly exceeding 1.5\u00b0C above the pre-industrial level [2]. The distribution of daily global surface air temperature anomalies from 1940 to 2025 showed that 2025 was significantly warmer than the 1991\u20132020 average [3]. Furthermore, 2025 was the warmest La Ni\u00f1a year on record both in terms of global air temperature and sea surface temperature [4].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the key climate events in December 2025 as reported in the provided context, and directly addresses the question.",
+    "retrieval_latency": 5.03,
+    "llm_latency": 47.76
+  },
+  {
+    "question": "How did ocean heat content trend in late 2025?",
+    "expected_source": "NOAA_Global_Climate_2025_12",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2024"
+    ],
+    "answer": "Based on the provided context, ocean heat content reached the highest level on record in 2024 and preliminary 2025 data shows continued warming. However, natural variability may have led to a small drop in 2025 to date compared to 2024 [1, 4]. The exact trend in late 2025 is not specified in the provided context.\n\nReferences:\n[1] SOURCE: WMO_State_of_Climate_2025_Update | URL: https://wmo.int/sites/default/files/2025-11/State%20of%20the%20Climate%202025%20Update%20COP30%20%2831%20oct%29.pdf | TAGS: {'domain': 'climate', 'year': '2025', 'publisher': 'WMO'}\n[4] SOURCE: WMO_State_of_Climate_2025_Update | URL: https://wmo.int/sites/default/files/2025-11/State%20of%20the%20Climate%202025%20Update%20COP30%20%2831%20oct%29.pdf | TAGS: {'domain': 'climate', 'year': '2025', 'publisher': 'WMO'}",
+    "faithfulness": 4,
+    "relevance": 4,
+    "reason": "The answer is based on the provided context and directly addresses the question, but it does not specify the trend in late 2025.",
+    "retrieval_latency": 5.22,
+    "llm_latency": 55.34
+  },
+  {
+    "question": "What were notable climate anomalies in November 2025?",
+    "expected_source": "NOAA_Global_Climate_2025_11",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "In November 2025, notable climate anomalies included record warmth across large parts of the western North Pacific [1]. This was consistent with a combination of La Ni\u00f1a conditions and a negative phase of the Pacific Decadal Oscillation (PDO) that characterized much of the year. Additionally, several regions experienced high temperature anomalies, such as the Antarctic region where the anomaly (+1.06\u00b0C) reached a record high in 2025 [3]. The Arctic also had an anomaly (+1.37\u00b0C), which was the second-highest on record [3]. In terms of extreme events, numerous tropical cyclones occurred around the world during 2025, including Cyclone Dikeledi in Madagascar (January), Tropical Cyclone Garance in R\u00e9union Island and Mauritius (November), among others [4].\n\nReferences:\n[1] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf | TAGS: {'domain': 'climate', 'year': '2025', 'publisher': 'Copernicus'}\n[3] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf | TAGS: {'domain': 'climate', 'year': '2025', 'publisher': 'Copernicus'}\n[4] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-202",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the notable climate anomalies in November 2025 as reported in the provided context, and directly addresses the question.",
+    "retrieval_latency": 5.08,
+    "llm_latency": 57.65
+  },
+  {
+    "question": "What climate patterns dominated October 2025 globally?",
+    "expected_source": "NOAA_Global_Climate_2025_10",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2025_Update",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "The climate patterns that dominated October 2025 globally were consistent with La Ni\u00f1a\u2013like conditions, as the average Sea Surface Temperatures (SST) were cooler than average in much of the eastern and central tropical Pacific [1]. However, the global air temperature for the entire year of 2025 was the second warmest on record, with October being one of the six months that exceeded 1.5\u00b0C above the pre-industrial level [3,4,5]. This suggests a combination of both La Ni\u00f1a and long-term warming trends influenced the climate patterns in October 2025.\n\nReferences:\n[1] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf\n[3] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf\n[4] SOURCE: WMO_State_of_Climate_2025_Update | URL: https://wmo.int/sites/default/files/2025-11/State%20of%20the%20Climate%202025%20Update%20COP30%20%2831%20oct%29.pdf\n[5] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the climate patterns in October 2025 as described in the provided context, and it directly addresses the question.",
+    "retrieval_latency": 4.53,
+    "llm_latency": 55.05
+  },
+  {
+    "question": "How did 2025 rank as an annual climate year overall?",
+    "expected_source": "NOAA_Global_Climate_2025_Annual",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "Based on the provided context from the Copernicus Global Climate Highlights report for 2025 [1], it is stated that 2025 was the second-highest annual climate year overall, marginally cooler than 2023 but warmer than 2024, which remains the warmest year on record. However, it's important to note that the ranking of years may vary slightly depending on the dataset used [5].\n\nReferences:\n[1] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf | TAGS: {'domain': 'climate', 'year': '2025', 'publisher': 'Copernicus'}\n[5] SOURCE: Copernicus_GCH_2025_Full_Report | URL: https://climate.copernicus.eu/sites/default/files/custom-uploads/GCH-2025/GCH2025-full-report.pdf | TAGS: {'domain': 'climate', 'year': '2025', 'publisher': 'Copernicus'}",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the information provided in the context and directly addresses the question about how 2025 ranked as an annual climate year overall.",
+    "retrieval_latency": 4.22,
+    "llm_latency": 43.65
+  },
+  {
+    "question": "What was the global average temperature anomaly for the full year 2025?",
+    "expected_source": "NOAA_Global_Climate_2025_Annual",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2024"
+    ],
+    "answer": "Based on the provided context, the global average temperature anomaly for the full year 2025 was 1.47\u00b0C above an estimate of the 1850-1900 average temperature [5]. This places 2025 as the third-warmest year on record, marginally (0.01\u00b0C) cooler than the second-warmest year 2023, according to ERA5 [5].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the information provided in the context and directly addresses the question.",
+    "retrieval_latency": 4.18,
+    "llm_latency": 34.19
+  },
+  {
+    "question": "How many billion dollar weather disasters occurred in the US in 2024?",
+    "expected_source": "NOAA_US_Climate_Assessment_2024",
+    "retrieved_sources": [
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024"
+    ],
+    "answer": "Based on the provided context, there were 27 billion-dollar weather disasters in the US in 2024. This information can be found in source [1], [3], and [5].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately and completely addresses the question based on the provided context.",
+    "retrieval_latency": 8.17,
+    "llm_latency": 27.92
+  },
+  {
+    "question": "What was the total cost of climate disasters in the US in 2024?",
+    "expected_source": "NOAA_US_Climate_Assessment_2024",
+    "retrieved_sources": [
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024",
+      "NOAA_US_Climate_Assessment_2024"
+    ],
+    "answer": "The total cost of climate disasters in the US in 2024 was $182.7 billion, as reported in [1].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer directly addresses the question by providing a total cost of climate disasters in the US in 2024, which is supported by the context from [1].",
+    "retrieval_latency": 6.02,
+    "llm_latency": 25.04
+  },
+  {
+    "question": "What climate indicators show the strongest trends according to the EPA 2024 report?",
+    "expected_source": "EPA_Climate_Indicators_2024",
+    "retrieved_sources": [
+      "Copernicus_GCH_2025_Full_Report",
+      "WMO_State_of_Climate_2025_Update",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2024",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "According to the EPA 2024 report, the strongest trends in climate indicators include:\n\n1. Rapid warming over land, which has risen around twice as fast as temperatures over the ocean in recent decades [1].\n2. Europe is the fastest-warming of all WMO regions, at around twice the global average [1].\n3. Arctic temperatures have risen more rapidly than those in the rest of the globe, with an estimated warming of around 3\u00b0C since the 1970s [1].\n4. The atmospheric concentration of carbon dioxide reached a new observed high in 2023, and continued to increase in 2024 [4].",
+    "faithfulness": 4,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the trends in climate indicators as reported in the provided context. However, it is important to note that the EPA 2024 report was not explicitly mentioned in the context, but the information presented aligns with reports from other sources such as Copernicus and WMO.",
+    "retrieval_latency": 6.01,
+    "llm_latency": 37.99
+  },
+  {
+    "question": "What does the EPA report say about greenhouse gas emission trends in the US?",
+    "expected_source": "EPA_Climate_Indicators_2024",
+    "retrieved_sources": [
+      "WMO_State_of_Climate_2024",
+      "NOAA_Wildfire_Climate_Connection",
+      "WMO_State_of_Climate_2024",
+      "WMO_State_of_Climate_2025_Update",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "The EPA report, as per the provided context, is not explicitly mentioned in the given sources. However, the WMO Greenhouse Gas Bulletin No. 20 [1] and the Intergovernmental Panel on Climate Change (IPCC) reports [3][4] provide information about greenhouse gas emission trends in the US.\n\nAccording to the WMO Greenhouse Gas Bulletin No. 20, global CO2 concentrations increased from 278 parts per million (ppm) in 1750 to 423.9 ppm in 2024, an increase of 53%. The IPCC report [4] states that emissions from fossil fuels have been the largest source of human emissions since the 1950s. Although these sources do not directly mention US-specific data, they provide a global perspective on greenhouse gas emission trends, with a significant portion attributed to fossil fuel emissions, which can be inferred to include the US as well.\n\n[1] SOURCE: WMO_State_of_Climate_2024 | URL: https://wmo.int/sites/default/files/2025-03/WMO-1368-2024_en.pdf | TAGS: {'domain': 'climate', 'year': '2024', 'publisher': 'WMO'}\n[3] INTERGOVERNMENTAL PANEL ON CLIMATE CHANGE (IPCC). Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change; Masson-Delmotte, V.; Zhai, P.; Pirani, A. et al., Eds.; Cambridge University Press: Cambridge, UK and New York, USA, 2021. https://doi.org/10.1017/9781009157896\n[",
+    "faithfulness": 4,
+    "relevance": 4,
+    "reason": "The answer provides a detailed explanation of the greenhouse gas emission trends in the US based on global reports, while also acknowledging that specific US data is not directly mentioned in the provided context.",
+    "retrieval_latency": 6.66,
+    "llm_latency": 60.19
+  },
+  {
+    "question": "How does the Department of Interior plan to adapt to wildfire risk?",
+    "expected_source": "DOI_Climate_Adaptation_Plan_2024",
+    "retrieved_sources": [
+      "NOAA_Wildfire_Climate_Connection",
+      "NIFC_Annual_Report_2024",
+      "NIFC_Annual_Report_2024",
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2022"
+    ],
+    "answer": "The Department of Interior does not explicitly plan specifically for adapting to wildfire risk in the provided context. However, it is known that NOAA, a lead federal science agency, provides data, tools, and information to help people understand, prepare for, and adapt to our changing climate [1]. This includes tracking wildfires and conditions that support wildfires [1]. Furthermore, the Fourth National Climate Assessment found that climate change is altering forested ecosystems and their function, resulting in an increase of the area burned by wildfire [1]. With continued high emissions of greenhouse gases, models project that the risk of very large wildfires will increase by up to six-fold in parts of the United States by mid-century [1].\n\nReferences:\n[1] SOURCE: NOAA_Wildfire_Climate_Connection | URL: https://www.noaa.gov/noaa-wildfire/wildfire-climate-connection",
+    "faithfulness": 5,
+    "relevance": 4,
+    "reason": "The answer is mostly faithful to the context, but it does not directly address the specific plan of the Department of Interior for adapting to wildfire risk. Instead, it discusses NOAA's role in providing data and information related to wildfires and climate change, which indirectly addresses the question by showing how the Department of Interior (through NOAA) is involved in understanding and",
+    "retrieval_latency": 6.16,
+    "llm_latency": 43.92
+  },
+  {
+    "question": "What percentage of Interior employees work in high wildfire risk locations?",
+    "expected_source": "DOI_Climate_Adaptation_Plan_2024",
+    "retrieved_sources": [
+      "NIFC_Annual_Report_2024",
+      "NIFC_Annual_Report_2025",
+      "NIFC_Annual_Report_2024",
+      "NIFC_Annual_Report_2022",
+      "NIFC_Annual_Report_2024"
+    ],
+    "answer": "Based on the provided context, there is no direct information available about the percentage of Interior employees working in high wildfire risk locations. The context mainly focuses on wildfire activity and statistics across different geographic areas and agencies in the United States for various years.\n\nTo answer this question, additional context would be needed that specifically mentions the number of Interior employees and their distribution across high wildfire risk locations. A relevant source could be a report or study focusing on the employment distribution of Interior employees in relation to wildfire risk areas.\n\n[1] SOURCE: NIFC_Annual_Report_2024 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2024/annual_report_2024.pdf\n[2] SOURCE: NIFC_Annual_Report_2025 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2025/annual_report_2025_0.pdf\n[3] SOURCE: NIFC_Annual_Report_2024 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2024/annual_report_2024.pdf\n[4] SOURCE: NIFC_Annual_Report_2022 | URL: https://www.nifc.gov/sites/default/files/NICC/2-Predictive%20Services/Intelligence/Annual%20Reports/2022/annual_report.2.pdf\n[5] SOURCE: NIFC_Annual_Report_202",
+    "faithfulness": 5,
+    "relevance": 1,
+    "reason": "The answer does not directly address the question about the percentage of Interior employees working in high wildfire risk locations, as it only discusses wildfire activity and statistics across different geographic areas.",
+    "retrieval_latency": 5.2,
+    "llm_latency": 69.79
+  },
+  {
+    "question": "How has climate change affected wildfire risk in the western United States?",
+    "expected_source": "NOAA_Wildfire_Climate_Connection",
+    "retrieved_sources": [
+      "NOAA_Wildfire_Climate_Connection",
+      "NOAA_Wildfire_Climate_Connection",
+      "NOAA_Wildfire_Climate_Connection",
+      "WMO_State_of_Climate_2024",
+      "Copernicus_GCH_2025_Full_Report"
+    ],
+    "answer": "Climate change has significantly increased wildfire risk in the western United States. A 2016 study found that climate change doubled the number of large fires between 1984 and 2015 by enhancing the drying of organic matter [1]. Furthermore, a 2021 study supported by NOAA concluded that climate change has been the main driver of the increase in fire weather in the western United States [1]. Drought and persistent heat have set the stage for extraordinary wildfire seasons from 2020 to 2022 across many western states, with all three years far surpassing the average of 1.2 million acres burned since 2016 [1].\n\nReferences:\n[1] NOAA_Wildfire_Climate_Connection | URL: https://www.noaa.gov/noaa-wildfire/wildfire-climate-connection",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the information provided in the context and directly addresses the question about how climate change affects wildfire risk in the western United States.",
+    "retrieval_latency": 5.23,
+    "llm_latency": 33.47
+  },
+  {
+    "question": "What role does drought play in increasing wildfire risk according to NOAA?",
+    "expected_source": "NOAA_Wildfire_Climate_Connection",
+    "retrieved_sources": [
+      "NOAA_Wildfire_Climate_Connection",
+      "NOAA_Wildfire_Climate_Connection",
+      "WMO_State_of_Climate_2024",
+      "NOAA_Wildfire_Climate_Connection",
+      "NIFC_Annual_Report_2024"
+    ],
+    "answer": "According to NOAA [1], drought plays a significant role in increasing wildfire risk by altering forested ecosystems and their function, leading to an increase of the area burned by wildfire. This is due to climate change enhancing the drying of organic matter and doubling the number of large fires between 1984 and 2015 in the western United States [2]. The lack of moisture in fuels such as trees, shrubs, grasses, and forest debris, which are all factors that require alignment for wildfires to occur, have strong ties to climate variability and change [2]. Furthermore, changes in climate create warmer, drier conditions, leading to longer and more active fire seasons [4]. In some types of forests in the western U.S., projections show that an average annual 1 degree C temperature increase would increase the median burned area per year by as much as 600% [4]. Drought also contributed to increased fire activity in certain regions such as the Great Lakes and the southern Plains [5].",
+    "faithfulness": 5,
+    "relevance": 5,
+    "reason": "The answer accurately summarizes the information from the provided context and directly addresses the question about the role of drought in increasing wildfire risk according to NOAA.",
+    "retrieval_latency": 4.42,
+    "llm_latency": 34.54
+  }
+]

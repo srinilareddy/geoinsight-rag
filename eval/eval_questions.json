@@ -1,0 +1,44 @@
+[
+  {"question": "Summarize key wildfire trends reported for 2025.", "expected_source": "NIFC_Annual_Report_2025"},
+  {"question": "How many acres burned in the US during the 2025 fire season?", "expected_source": "NIFC_Annual_Report_2025"},
+
+  {"question": "How many wildfires and acres burned were reported in 2024?", "expected_source": "NIFC_Annual_Report_2024"},
+  {"question": "Which geographic area had the largest proportion of acres burned in 2024?", "expected_source": "NIFC_Annual_Report_2024"},
+
+  {"question": "What were the notable wildfire events in the US during 2022?", "expected_source": "NIFC_Annual_Report_2022"},
+  {"question": "How did 2022 wildfire acres compare to the five and ten year averages?", "expected_source": "NIFC_Annual_Report_2022"},
+
+  {"question": "What are the main climate signals highlighted in the 2025 climate update?", "expected_source": "WMO_State_of_Climate_2025_Update"},
+  {"question": "What does the WMO 2025 report say about global temperature anomalies?", "expected_source": "WMO_State_of_Climate_2025_Update"},
+
+  {"question": "What does the WMO 2024 report say about sea level rise?", "expected_source": "WMO_State_of_Climate_2024"},
+  {"question": "How does 2024 rank in terms of global temperature records according to WMO?", "expected_source": "WMO_State_of_Climate_2024"},
+
+  {"question": "What does the Copernicus report indicate about greenhouse gases?", "expected_source": "Copernicus_GCH_2025_Full_Report"},
+  {"question": "What CO2 concentration levels does the Copernicus 2025 report record?", "expected_source": "Copernicus_GCH_2025_Full_Report"},
+
+  {"question": "What were global temperature anomalies in January 2026?", "expected_source": "NOAA_Global_Climate_2026_01"},
+  {"question": "How did Arctic sea ice extent compare to average in January 2026?", "expected_source": "NOAA_Global_Climate_2026_01"},
+
+  {"question": "What were the key climate events in December 2025 globally?", "expected_source": "NOAA_Global_Climate_2025_12"},
+  {"question": "How did ocean heat content trend in late 2025?", "expected_source": "NOAA_Global_Climate_2025_12"},
+
+  {"question": "What were notable climate anomalies in November 2025?", "expected_source": "NOAA_Global_Climate_2025_11"},
+
+  {"question": "What climate patterns dominated October 2025 globally?", "expected_source": "NOAA_Global_Climate_2025_10"},
+
+  {"question": "How did 2025 rank as an annual climate year overall?", "expected_source": "NOAA_Global_Climate_2025_Annual"},
+  {"question": "What was the global average temperature anomaly for the full year 2025?", "expected_source": "NOAA_Global_Climate_2025_Annual"},
+
+  {"question": "How many billion dollar weather disasters occurred in the US in 2024?", "expected_source": "NOAA_US_Climate_Assessment_2024"},
+  {"question": "What was the total cost of climate disasters in the US in 2024?", "expected_source": "NOAA_US_Climate_Assessment_2024"},
+
+  {"question": "What climate indicators show the strongest trends according to the EPA 2024 report?", "expected_source": "EPA_Climate_Indicators_2024"},
+  {"question": "What does the EPA report say about greenhouse gas emission trends in the US?", "expected_source": "EPA_Climate_Indicators_2024"},
+
+  {"question": "How does the Department of Interior plan to adapt to wildfire risk?", "expected_source": "DOI_Climate_Adaptation_Plan_2024"},
+  {"question": "What percentage of Interior employees work in high wildfire risk locations?", "expected_source": "DOI_Climate_Adaptation_Plan_2024"},
+
+  {"question": "How has climate change affected wildfire risk in the western United States?", "expected_source": "NOAA_Wildfire_Climate_Connection"},
+  {"question": "What role does drought play in increasing wildfire risk according to NOAA?", "expected_source": "NOAA_Wildfire_Climate_Connection"}
+]

@@ -1,0 +1,17 @@
+python-dotenv
+requests
+beautifulsoup4
+lxml
+pypdf
+numpy
+pandas
+scikit-learn
+sentence-transformers
+faiss-cpu
+rank-bm25
+fastapi
+uvicorn
+streamlit
+spacy
+httpx
+python-multipart

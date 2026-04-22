@@ -1,0 +1,105 @@
+version: "3.9"
+
+services:
+
+  # ── Ollama — local LLM server ──────────────────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: geoinsight-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+    # GPU support — uncomment if you have an NVIDIA GPU
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+
+  # ── pull mistral:7b on first startup ──────────────────────────────────────
+  ollama-pull:
+    image: ollama/ollama:latest
+    container_name: geoinsight-ollama-pull
+    depends_on:
+      - ollama
+    entrypoint: >
+      sh -c "
+        echo 'Waiting for Ollama to be ready...' &&
+        sleep 5 &&
+        ollama pull mistral:7b &&
+        echo 'Model pulled successfully.'
+      "
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+    restart: "no"
+
+  # ── Streamlit UI ───────────────────────────────────────────────────────────
+  streamlit:
+    build: .
+    container_name: geoinsight-streamlit
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data          # persist index + raw data + SQLite db
+      - ./eval:/app/eval          # persist eval results
+    env_file:
+      - .env
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+    depends_on:
+      - ollama
+    restart: unless-stopped
+    command: streamlit run app.py --server.port=8501 --server.address=0.0.0.0
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ── FastAPI REST endpoint ──────────────────────────────────────────────────
+  api:
+    build: .
+    container_name: geoinsight-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./eval:/app/eval
+    env_file:
+      - .env
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+    depends_on:
+      - ollama
+    restart: unless-stopped
+    command: uvicorn src.api:app --host 0.0.0.0 --port 8000 --workers 4
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # ── pipeline runner — run once to ingest + index ───────────────────────────
+  pipeline:
+    build: .
+    container_name: geoinsight-pipeline
+    volumes:
+      - ./data:/app/data
+      - ./eval:/app/eval
+    env_file:
+      - .env
+    environment:
+      - OLLAMA_URL=http://ollama:11434
+    depends_on:
+      - ollama
+    restart: "no"
+    command: python run_all.py --skip-ingest
+    profiles:
+      - pipeline   # only runs when explicitly called
+
+volumes:
+  ollama_data:
